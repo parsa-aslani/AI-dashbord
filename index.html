@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/bootstrap-reboot.min.css" />
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/font.css" />
+    <title>چت بات</title>
+  </head>
+  <body>
+    <nav
+      class="navbar px-2 px-md-4 dashbord-navbar shadow d-flex justify-content-md-end sticky-top"
+    >
+      <button
+        class="btn offcanvas-btn d-flex align-items-center justify-content-center"
+        type="button"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasScrolling"
+        aria-controls="offcanvasScrolling"
+      >
+        <i class="fa fa-bars offcanvas-btn-bar" aria-hidden="true"></i>
+      </button>
+
+      <div
+        class="offcanvas-lg offcanvas offcanvas-end navbar-offcanvas shadow-lg"
+        data-bs-scroll="true"
+        data-bs-backdrop="false"
+        tabindex="-1"
+        id="offcanvasScrolling"
+        aria-labelledby="offcanvasScrollingLabel"
+      >
+        <div class="offcanvas-header">
+          <h5 class="offcanvas-title" id="offcanvasScrollingLabel">
+            امکانات <span class="site-name px-2 shadow-sm">موبو چت </span>
+          </h5>
+          <button
+            type="button"
+            class="btn-close text-reset"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+            id="closeoffcanvas"
+          ></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column">
+          <div class="my-auto text-center">
+            <div class="offcanvas-item-box">
+              <a href="#" class="offcanvas-item d-flex align-items-center">
+                <i
+                  class="fa fa-angle-left offcanvas-item-icon"
+                  aria-hidden="true"
+                ></i
+                >پیام های من</a
+              >
+              <a href="#" class="offcanvas-item pt-3 d-flex align-items-center">
+                <i
+                  class="fa fa-angle-left offcanvas-item-icon"
+                  aria-hidden="true"
+                ></i>
+                چت بات های من</a
+              >
+              <a href="#" class="offcanvas-item pt-3 d-flex align-items-center">
+                <i
+                  class="fa fa-angle-left offcanvas-item-icon"
+                  aria-hidden="true"
+                ></i
+                >مخاطبین</a
+              >
+              <a href="#" class="offcanvas-item pt-3 d-flex align-items-center">
+                <i
+                  class="fa fa-angle-left offcanvas-item-icon"
+                  aria-hidden="true"
+                ></i
+                >امار و داده ها</a
+              >
+              <a href="#" class="offcanvas-item pt-3 d-flex align-items-center">
+                <i
+                  class="fa fa-angle-left offcanvas-item-icon"
+                  aria-hidden="true"
+                ></i
+                >پایگاه های دانش</a
+              >
+            </div>
+            <div class="navbar-bar my-3"></div>
+            <div class="w-75 mx-auto">
+              <p class="my-1 py-1 px-2 subscription-text shadow-sm">
+                تعداد روز باقی مانده :
+                <span class="subscription-discription">27</span>
+              </p>
+              <p class="my-1 py-1 px-2 subscription-text shadow-sm">
+                تعداد موبو چت ها :
+                <span class="subscription-discription">4</span>
+              </p>
+              <p class="my-1 py-1 px-2 subscription-text shadow-sm">
+                نوع اشتراک: <span class="subscription-discription">طلایی</span>
+              </p>
+            </div>
+            <button class="w-75 mx-auto py-2 rounded subscription shadow mt-2">
+              خرید اشتراک <i class="fa fa-plus" aria-hidden="true"></i>
+            </button>
+            <div class="navbar-bar my-3"></div>
+            <div class="d-flex mx-auto justify-content-center">
+              <button
+                class="btn my-2 mx-2 add-telegram-icon d-flex align-items-center justify-content-center shadow"
+              >
+                <i class="fab fa-telegram" aria-hidden="true"></i>
+              </button>
+              <button
+                class="btn my-2 mx-3 add-instagram-icon d-flex align-items-center justify-content-center shadow"
+              >
+                <i class="fab fa-instagram" aria-hidden="true"></i>
+              </button>
+              <button
+                class="btn my-2 mx-2 add-whatsapp-icon d-flex align-items-center justify-content-center shadow"
+              >
+                <i class="fab fa-whatsapp" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="d-flex">
+        <div class="change-mode-box my-auto shadow">
+          <h6 class="change-mode-btn btn d-flex justify-content-center align-items-center">
+            <i class="fas fa-moon my-auto"></i>
+          </h6>
+        </div>
+        <div
+          class="navbar-profile d-flex align-items-center my-auto mx-3 mx-md-4 py-2 px-2 shadow"
+        >
+          <img
+            src="/helpers/images/man.jpg"
+            alt="navbar-profile-img"
+            class="navbar-profile-img shadow-sm"
+          />
+          <div class="dropdown mx-2">
+            <h6
+              class="dropdown-toggle my-auto"
+              role="button"
+              id="dropdownMenuLink"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              مرتضی کرمی
+            </h6>
+
+            <ul
+              class="dropdown-menu text-end shadow rounded"
+              aria-labelledby="dropdownMenuLink"
+            >
+              <li>
+                <a class="dropdown-item" href="#"
+                  >پروفایل من
+                  <i
+                    class="fa fa-user profile-menu-icon mx-1"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#"
+                  >داشبورد
+                  <i
+                    class="fa fa-address-card profile-menu-icon mx-1"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </li>
+              <li><hr class="dropdown-divider my-1" /></li>
+              <li>
+                <a class="dropdown-item" href="#"
+                  >خروج از پروفایل
+                  <i
+                    class="fa fa-sign-out profile-menu-icon mx-1"
+                    aria-hidden="true"
+                  ></i
+                ></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <img
+          src="./helpers/images/domingo-1756201993629.png"
+          alt="site-icon"
+          class="site-icon d-none d-sm-block"
+        />
+      </div>
+    </nav>
+    <div class="create-chat-box mx-auto mt-5">
+      <div
+        class="create-chat py-3 py-lg-5 px-2 px-lg-4 h-100 d-flex flex-column justify-content-center"
+      >
+        <h3 class="create-chat-title">
+          سلام! میخوای برا سایتت دستیار هوش مصنوعی بسازی ؟
+        </h3>
+        <p class="mt-3 create-chat-discription text-center text-md-end">
+          با موبو چت برای سایتت میتونی یه دستیار یا پشتیبانی 24 ساعته بذون دردسر
+          فقط نو چند دقیقه بسازی همین الان با کلیک رو دکمه زیر دستیار خودتو بساز
+          یا اینکه میتونی با خرید اشتراک از نسخه های هوشمند تر و بهتر موبو چت
+          دسترسی پیدا کنی
+        </p>
+        <div class="mt-4 d-flex flex-column flex-md-row">
+          <button
+            class="mx-2 btn px-3 py-2 start-create-chat"
+            data-bs-toggle="modal"
+            data-bs-target="#exampleModal"
+          >
+            شروع ساخت موبو چت <i class="fas fa-robot"></i>
+          </button>
+          <button class="mx-2 btn px-3 py-2 subscription mt-3 mt-md-0">
+            خرید اشتراک <i class="fa fa-plus" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div
+      class="modal fade"
+      id="exampleModal"
+      tabindex="-1"
+      aria-labelledby="exampleModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog">
+        <div class="modal-content create-modal">
+          <div class="d-flex justify-content-between p-3 header-modal">
+            <h5 class="modal-title" id="exampleModalLabel">ساخت موبو چت</h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <form action="">
+            <div class="modal-body py-4">
+              <div class="d-flex justify-content-center">
+                <div class="d-flex align-items-center">
+                  <div
+                    class="dot-progress d-flex justify-content-center align-items-center shadow"
+                  >
+                    <h6 class="my-auto dot-progress-text px-1">نام موبو چت</h6>
+                  </div>
+                  <div class="bar-progress shadow"></div>
+                </div>
+                <div class="d-flex align-items-center">
+                  <div
+                    class="dot-progress d-flex justify-content-center align-items-center shadow"
+                  >
+                    <h6 class="my-auto dot-progress-text px-1">
+                      اتصال به پایگاه داده
+                    </h6>
+                  </div>
+                  <div class="bar-progress shadow"></div>
+                </div>
+                <div class="d-flex align-items-center">
+                  <div
+                    class="dot-progress d-flex justify-content-center align-items-center shadow"
+                  >
+                    <h6 class="my-auto dot-progress-text px-1">ساخت موبو چت</h6>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <input
+                  type="text"
+                  placeholder="نام موبو چت ..."
+                  class="form-control mt-4 w-75 mx-auto create-chat-input py-2"
+                />
+              </div>
+            </div>
+            <div class="d-flex justify-content-between px-3 py-2 footer-modal">
+              <button
+                type="button"
+                class="btn py-2 btn-secondary create-modal-btn d-flex align-items-center justify-content-center"
+                data-bs-dismiss="modal"
+              >
+                <i class="fa fa-angle-right mx-1" aria-hidden="true"></i> بازگشت
+              </button>
+              <button
+                type="submit"
+                class="btn py-2 create-modal-btn create-confirm d-flex align-items-center justify-content-center"
+              >
+                تایید <i class="fa fa-check mx-1" aria-hidden="true"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="/js/all.js"></script>
+  <script src="/js/bootstrap.bundle.min.js"></script>
+  <script src="/js/main.js"></script>
+</html>

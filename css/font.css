@@ -1,0 +1,17 @@
+@font-face {
+  font-family: "samim";
+  font-weight: 700;
+  font-style: normal;
+  src: url(/helpers/fonts/Samim.woff), url(/helpers/fonts/Samim.woff2),
+    url(/helpers/fonts/Samim.eot), url(/helpers/fonts/Samim.ttf);
+}
+@font-face {
+  font-family: "vazir";
+  font-weight: 900;
+  font-style: normal;
+  src: url(/helpers/fonts/Vazir-Bold.woff), url(/helpers/fonts/Vazir-Bold.woff2),
+    url(/helpers/fonts/Vazir-Bold.eot), url(/helpers/fonts/Vazir-Bold.ttf);
+}
+body {
+  font-family: "samim" !important;
+}
